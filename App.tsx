@@ -35,7 +35,6 @@ type AppButtonProps = {
   outlined?: boolean;
 };
 
-/* ---------- Reusable Components ---------- */
 
 const InputField = ({
   label,
